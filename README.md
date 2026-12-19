@@ -21,7 +21,7 @@ A course finder: search 250 short courses by words, category and level, sort the
 
 1. Install Node.js 22 or newer.
 2. In this folder, run `npm install`.
-3. Run `npm run dev` and open http://localhost:3000.
+3. Run `npm run dev` .
 4. Run `npm test` for the unit tests, and `npm run check` (with the server running) for the API.
 5. `npm run slow` starts the server with slow answers, to see the loading state.
 
